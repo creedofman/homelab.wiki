@@ -10,4 +10,4 @@
 **Layout:**  
 - ESXi 6.5 aka [Mandalore](mandalore)  
   - Ubuntu 16.04 Desktop aka [Niner](niner)  
-  - Ubuntu 16.04 Server aka [Fi](machine-notes/fi)  
+  - Ubuntu 16.04 Server aka [Fi](fi)  
