@@ -1,0 +1,4 @@
+- Ubuntu 16.04 Desktop aka Niner  
+  - 4x CPU  
+  - 4GB RAM  
+  - 16GB virtual disk  
