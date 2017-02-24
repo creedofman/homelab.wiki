@@ -8,6 +8,6 @@
 ---
 
 **Layout:**  
-- ESXi 6.5 aka [Mandalore](./machine-notes/mandalore)  
-  - Ubuntu 16.04 Desktop aka [Niner](./machine-notes/niner)  
-  - Ubuntu 16.04 Server aka [Fi](./machine-notes/fi)  
+- ESXi 6.5 aka [Mandalore](mandalore)  
+  - Ubuntu 16.04 Desktop aka [Niner](niner)  
+  - Ubuntu 16.04 Server aka [Fi](machine-notes/fi)  
