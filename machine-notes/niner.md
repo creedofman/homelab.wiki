@@ -1,4 +1,5 @@
-- Ubuntu 16.04 Desktop aka Niner  
+- Ubuntu 16.04 Desktop  
+  - Hostname **Niner**  
   - 4x CPU  
   - 4GB RAM  
   - 16GB virtual disk  
